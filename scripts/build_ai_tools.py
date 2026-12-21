@@ -47,13 +47,16 @@ def icon(name, color, x, y, size):
 def build(theme):
     """Icons only: one left-aligned row, no tiles and no text."""
     c = THEMES[theme]
-    SIZE, STEP, PAD_X, PAD_Y = 40, 72, 4, 8
+    SIZE, STEP, PAD_X, PAD_Y = 40, 96, 4, 8
     W = PAD_X * 2 + (len(TOOLS) - 1) * STEP + SIZE
     H = PAD_Y * 2 + SIZE
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">']
     for i, (name, title, desc, brand) in enumerate(TOOLS):
-        out.append(f"<title>{title}</title>" if False else "")
         out.append(icon(name, brand or c["icon"], PAD_X + i * STEP, PAD_Y, SIZE))
+        if i < len(TOOLS) - 1:  # thin vertical divider between icons
+            x = PAD_X + i * STEP + SIZE + (STEP - SIZE) / 2
+            out.append(f'<line x1="{x}" y1="{PAD_Y + 6}" x2="{x}" y2="{PAD_Y + SIZE - 6}" '
+                       f'stroke="{c["border"]}" stroke-width="1"/>')
     out.append("</svg>")
     return "\n".join(x for x in out if x)
 
