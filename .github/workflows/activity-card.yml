@@ -8,6 +8,9 @@ on:
     paths:
       - "scripts/build_activity_card.py"
       - "scripts/build_footer.py"
+      - "scripts/build_timeline.py"
+      - "scripts/build_projects.py"
+      - "scripts/build_stack_grid.py"
 
 permissions:
   contents: write
@@ -29,11 +32,14 @@ jobs:
         run: |
           python scripts/build_activity_card.py
           python scripts/build_footer.py
+          python scripts/build_timeline.py
+          python scripts/build_projects.py
+          python scripts/build_stack_grid.py
 
       - name: Commit the new card
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity-*.svg assets/footer-*.svg
+          git add assets/activity-*.svg assets/footer-*.svg assets/timeline-*.svg assets/stack-*.svg assets/project-*.svg README.md
           git diff --cached --quiet || git commit -m "Update activity card"
           git push

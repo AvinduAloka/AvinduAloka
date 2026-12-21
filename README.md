@@ -12,11 +12,17 @@ Sri Lanka &nbsp;|&nbsp; Full-Stack Development &nbsp;|&nbsp; AI Engineering &nbs
 
 ## About Me
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
-  <img src="assets/about-light.svg" alt="About Avindu Aloka" width="100%">
-</picture>
+I am a Software Engineer from Sri Lanka who enjoys building software, exploring new technologies and solving real-world problems through code. I work mostly in C# and the .NET ecosystem, alongside Laravel, React and FastAPI, and I am happiest when a piece of software makes someone's everyday work simpler. My days are spent between backend systems, user interfaces and the data that connects them, and I enjoy every layer of that stack.
+
+My interests cover both full-stack application development and artificial intelligence. I design backend systems, build user-friendly interfaces and integrate intelligent features into practical applications, from the database and API layer through to the screen the user actually sees.
+
+I am especially interested in AI-powered business solutions and automation. That means applications that understand business data and give useful, context-aware answers, built on large language models, retrieval-augmented generation and vector search, and workflows that remove repetitive work so everyday processes become faster and more efficient.
+
+I build enterprise software such as ERP, point-of-sale, inventory and business management systems. I aim for reliable, scalable applications with a clear structure that can grow with the business.
+
+I keep learning. Right now that means advanced AI engineering and LLM application development, RAG architectures and semantic search, AI agents, DevOps with Docker and CI/CD, and software architecture and performance optimization.
+
+I believe good software is not just about writing code. It is about understanding problems, finding the right solutions and continuously improving the way things work.
 
 ---
 
@@ -124,6 +130,26 @@ Software architecture, performance optimization and scalable system design, the 
 </picture>
 
 <sub>Built from my real public contributions and refreshed daily by a GitHub Action.</sub>
+
+---
+
+## Projects
+
+<!-- PROJECTS:START -->
+Projects appear here after the first automatic update.
+<!-- PROJECTS:END -->
+
+---
+
+## GitHub Timeline
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg">
+  <img src="assets/timeline-light.svg" alt="My GitHub activity year by year" width="100%">
+</picture>
+
+<sub>Built from my real public GitHub activity and refreshed daily by a GitHub Action.</sub>
 
 ---
 
