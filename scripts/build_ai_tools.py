@@ -1,4 +1,4 @@
-"""Builds assets/aitools-light.svg and assets/aitools-dark.svg: the AI tools grid (same design as the stack grid).
+"""Builds assets/aitools-light.svg and assets/aitools-dark.svg: the AI tools icon row (icons only).
 Edit TOOLS to add or remove a tool (put its icon in scripts/icons/ as ai_<name>.svg), then run:
     python scripts/build_ai_tools.py
 """
@@ -45,25 +45,17 @@ def icon(name, color, x, y, size):
 
 
 def build(theme):
+    """Icons only: one left-aligned row, no tiles and no text."""
     c = THEMES[theme]
-    FF = "font-family=\"'Google Sans','Product Sans',Helvetica,Arial,sans-serif\""
-    rows = -(-len(TOOLS) // COLS)
-    W = PAD * 2 + COLS * TILE_W + (COLS - 1) * GAP
-    H = PAD * 2 + rows * TILE_H + (rows - 1) * GAP
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
-           f'<defs><style>{font_css()}.tile{{fill:transparent;stroke:{c["border"]};transition:stroke .2s}}'
-           f'.tile:hover{{stroke:{c["hover"]}}}</style></defs>']
+    SIZE, STEP, PAD_X, PAD_Y = 40, 72, 4, 8
+    W = PAD_X * 2 + (len(TOOLS) - 1) * STEP + SIZE
+    H = PAD_Y * 2 + SIZE
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">']
     for i, (name, title, desc, brand) in enumerate(TOOLS):
-        r, col = divmod(i, COLS)
-        x, y = PAD + col * (TILE_W + GAP), PAD + r * (TILE_H + GAP)
-        out.append(f'<rect class="tile" x="{x}" y="{y}" width="{TILE_W}" height="{TILE_H}" rx="{RADIUS}"/>')
-        out.append(icon(name, brand or c["icon"], x + 18, y + 22, 24))
-        out.append(f'<text x="{x + 56}" y="{y + 31}" {FF} font-size="15" font-weight="700" fill="{c["title"]}">{title}</text>')
-        out.append(f'<text x="{x + 56}" y="{y + 50}" {FF} font-size="12" font-weight="500" fill="{c["kind"]}">{desc}</text>')
-        out.append(f'<text x="{x + TILE_W - 14}" y="{y + 24}" {FF} font-size="11" font-weight="500" '
-                   f'fill="{c["kind"]}" opacity=".55" text-anchor="end">{i + 1:02d}</text>')
+        out.append(f"<title>{title}</title>" if False else "")
+        out.append(icon(name, brand or c["icon"], PAD_X + i * STEP, PAD_Y, SIZE))
     out.append("</svg>")
-    return "\n".join(out)
+    return "\n".join(x for x in out if x)
 
 
 if __name__ == "__main__":

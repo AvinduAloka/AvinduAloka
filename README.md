@@ -150,7 +150,7 @@ Software architecture, performance optimization and scalable system design, the 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/aitools-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/aitools-light.svg">
-  <img src="assets/aitools-light.svg" alt="AI tools I use: Claude Code, OpenCode, Antigravity, GitHub Copilot and Cursor" width="100%">
+  <img src="assets/aitools-light.svg" alt="AI tools I use: Claude Code, OpenCode, Antigravity, GitHub Copilot and Cursor" height="56">
 </picture>
 
 ---
