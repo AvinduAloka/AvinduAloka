@@ -136,7 +136,39 @@ Software architecture, performance optimization and scalable system design, the 
 ## Projects
 
 <!-- PROJECTS:START -->
-Projects appear here after the first automatic update.
+<p>
+<a href="https://github.com/AvinduAloka/ai-powered-order-batching-smart-picking"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg">
+  <img src="assets/project-1-light.svg" alt="ai-powered-order-batching-smart-picking" width="280">
+</picture></a>&nbsp;
+<a href="https://github.com/Axivora-Mind/Warehouse-Map-Provider"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg">
+  <img src="assets/project-2-light.svg" alt="Warehouse-Map-Provider" width="280">
+</picture></a>&nbsp;
+<a href="https://github.com/AvinduAloka/AutoMobile-Service-Center---Car-repairing-Project"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg">
+  <img src="assets/project-3-light.svg" alt="AutoMobile-Service-Center---Car-repairing-Project" width="280">
+</picture></a>
+<br>
+<a href="https://github.com/AvinduAloka/Fish-Feeder-Project-on-Arduino"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg">
+  <img src="assets/project-4-light.svg" alt="Fish-Feeder-Project-on-Arduino" width="280">
+</picture></a>&nbsp;
+<a href="https://github.com/AvinduAloka/Hotel-Management-System"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-5-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-5-light.svg">
+  <img src="assets/project-5-light.svg" alt="Hotel-Management-System" width="280">
+</picture></a>&nbsp;
+<a href="https://github.com/AvinduAloka/Mobile-management-system-C-"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-6-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-6-light.svg">
+  <img src="assets/project-6-light.svg" alt="Mobile-management-system-C-" width="280">
+</picture></a>
+</p>
 <!-- PROJECTS:END -->
 
 ---
