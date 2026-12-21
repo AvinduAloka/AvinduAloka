@@ -145,6 +145,16 @@ Software architecture, performance optimization and scalable system design, the 
 
 ---
 
+## AI Tools I Use
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/aitools-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/aitools-light.svg">
+  <img src="assets/aitools-light.svg" alt="AI tools I use: Claude Code, OpenCode, Antigravity, GitHub Copilot and Cursor" width="100%">
+</picture>
+
+---
+
 ## Let's Connect
 
 <p>
