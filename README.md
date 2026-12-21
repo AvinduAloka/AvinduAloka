@@ -84,9 +84,9 @@ Automation that reduces repetitive work and improves business workflows, applyin
 ## Languages and Frameworks
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=202612211425">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=202612211425">
-  <img src="assets/stack-light.svg?v=202612211425" alt="Languages and frameworks I use" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=202612211426">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=202612211426">
+  <img src="assets/stack-light.svg?v=202612211426" alt="Languages and frameworks I use" width="100%">
 </picture>
 
 ---
@@ -124,9 +124,9 @@ Software architecture, performance optimization and scalable system design, the 
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=202612211425">
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=202612211425">
-  <img src="assets/activity-light.svg?v=202612211425" alt="My weekly GitHub contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=202612211426">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=202612211426">
+  <img src="assets/activity-light.svg?v=202612211426" alt="My weekly GitHub contributions" width="100%">
 </picture>
 
 <sub>Built from my real public contributions and refreshed daily by a GitHub Action.</sub>
@@ -136,9 +136,9 @@ Software architecture, performance optimization and scalable system design, the 
 ## GitHub Timeline
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg?v=202612211425">
-  <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg?v=202612211425">
-  <img src="assets/timeline-light.svg?v=202612211425" alt="My GitHub activity year by year" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg?v=202612211426">
+  <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg?v=202612211426">
+  <img src="assets/timeline-light.svg?v=202612211426" alt="My GitHub activity year by year" width="100%">
 </picture>
 
 <sub>Built from my real public GitHub activity and refreshed daily by a GitHub Action.</sub>
@@ -218,9 +218,9 @@ Conversations about software, AI and automation. Reach me by email at avindualok
 
 <p align="right">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=202612211425">
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=202612211425">
-    <img src="assets/footer-light.svg?v=202612211425" alt="Profile views, followers and copyright" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=202612211426">
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=202612211426">
+    <img src="assets/footer-light.svg?v=202612211426" alt="Profile views, followers and copyright" width="100%">
   </picture>
   <img src="https://hits.sh/github.com/AvinduAloka.svg?style=for-the-badge&label=&color=transparent&labelColor=transparent&extraCount=-1" width="1" height="1" alt="">
 </p>
