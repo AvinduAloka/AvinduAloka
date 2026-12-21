@@ -41,13 +41,12 @@ jobs:
         continue-on-error: true
         run: python scripts/build_timeline.py
 
-      - name: Projects
-        continue-on-error: true
-        run: python scripts/build_projects.py
-
       - name: Languages and frameworks
         continue-on-error: true
         run: python scripts/build_stack_grid.py
+
+      - name: Refresh image cache stamps
+        run: python scripts/bust_cache.py
 
       - name: Commit the new cards
         run: |

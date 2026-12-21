@@ -84,9 +84,9 @@ Automation that reduces repetitive work and improves business workflows, applyin
 ## Languages and Frameworks
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-light.svg" alt="Languages and frameworks I use" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=202612211425">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=202612211425">
+  <img src="assets/stack-light.svg?v=202612211425" alt="Languages and frameworks I use" width="100%">
 </picture>
 
 ---
@@ -124,61 +124,21 @@ Software architecture, performance optimization and scalable system design, the 
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img src="assets/activity-light.svg" alt="My weekly GitHub contributions" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg?v=202612211425">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg?v=202612211425">
+  <img src="assets/activity-light.svg?v=202612211425" alt="My weekly GitHub contributions" width="100%">
 </picture>
 
 <sub>Built from my real public contributions and refreshed daily by a GitHub Action.</sub>
 
 ---
 
-## Projects
-
-<!-- PROJECTS:START -->
-<p>
-<a href="https://github.com/AvinduAloka/ai-powered-order-batching-smart-picking"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg">
-  <img src="assets/project-1-light.svg" alt="ai-powered-order-batching-smart-picking" width="280">
-</picture></a>&nbsp;
-<a href="https://github.com/Axivora-Mind/Warehouse-Map-Provider"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg">
-  <img src="assets/project-2-light.svg" alt="Warehouse-Map-Provider" width="280">
-</picture></a>&nbsp;
-<a href="https://github.com/AvinduAloka/AutoMobile-Service-Center---Car-repairing-Project"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg">
-  <img src="assets/project-3-light.svg" alt="AutoMobile-Service-Center---Car-repairing-Project" width="280">
-</picture></a>
-<br>
-<a href="https://github.com/AvinduAloka/Fish-Feeder-Project-on-Arduino"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg">
-  <img src="assets/project-4-light.svg" alt="Fish-Feeder-Project-on-Arduino" width="280">
-</picture></a>&nbsp;
-<a href="https://github.com/AvinduAloka/Hotel-Management-System"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-5-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-5-light.svg">
-  <img src="assets/project-5-light.svg" alt="Hotel-Management-System" width="280">
-</picture></a>&nbsp;
-<a href="https://github.com/AvinduAloka/Mobile-management-system-C-"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-6-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-6-light.svg">
-  <img src="assets/project-6-light.svg" alt="Mobile-management-system-C-" width="280">
-</picture></a>
-</p>
-<!-- PROJECTS:END -->
-
----
-
 ## GitHub Timeline
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg">
-  <img src="assets/timeline-light.svg" alt="My GitHub activity year by year" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg?v=202612211425">
+  <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg?v=202612211425">
+  <img src="assets/timeline-light.svg?v=202612211425" alt="My GitHub activity year by year" width="100%">
 </picture>
 
 <sub>Built from my real public GitHub activity and refreshed daily by a GitHub Action.</sub>
@@ -258,9 +218,9 @@ Conversations about software, AI and automation. Reach me by email at avindualok
 
 <p align="right">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-    <img src="assets/footer-light.svg" alt="Profile views, followers and copyright" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=202612211425">
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=202612211425">
+    <img src="assets/footer-light.svg?v=202612211425" alt="Profile views, followers and copyright" width="100%">
   </picture>
   <img src="https://hits.sh/github.com/AvinduAloka.svg?style=for-the-badge&label=&color=transparent&labelColor=transparent&extraCount=-1" width="1" height="1" alt="">
 </p>
