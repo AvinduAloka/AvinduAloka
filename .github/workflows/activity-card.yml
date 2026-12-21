@@ -1,4 +1,4 @@
-name: Update activity card
+name: Update profile cards
 
 on:
   schedule:
@@ -6,11 +6,8 @@ on:
   workflow_dispatch:          # lets you run it by hand from the Actions tab
   push:
     paths:
-      - "scripts/build_activity_card.py"
-      - "scripts/build_footer.py"
-      - "scripts/build_timeline.py"
-      - "scripts/build_projects.py"
-      - "scripts/build_stack_grid.py"
+      - "scripts/**"
+      - ".github/workflows/activity-card.yml"
 
 permissions:
   contents: write
@@ -18,6 +15,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
     steps:
       - uses: actions/checkout@v4
 
@@ -25,21 +25,35 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build the activity card
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
-        run: |
-          python scripts/build_activity_card.py
-          python scripts/build_footer.py
-          python scripts/build_timeline.py
-          python scripts/build_projects.py
-          python scripts/build_stack_grid.py
+      - name: Install dependencies
+        run: pip install fonttools
 
-      - name: Commit the new card
+      # Each card is built on its own, so one failure never blocks the others.
+      - name: Activity card
+        continue-on-error: true
+        run: python scripts/build_activity_card.py
+
+      - name: Footer
+        continue-on-error: true
+        run: python scripts/build_footer.py
+
+      - name: Timeline
+        continue-on-error: true
+        run: python scripts/build_timeline.py
+
+      - name: Projects
+        continue-on-error: true
+        run: python scripts/build_projects.py
+
+      - name: Languages and frameworks
+        continue-on-error: true
+        run: python scripts/build_stack_grid.py
+
+      - name: Commit the new cards
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity-*.svg assets/footer-*.svg assets/timeline-*.svg assets/stack-*.svg assets/project-*.svg README.md
-          git diff --cached --quiet || git commit -m "Update activity card"
+          git add -A assets README.md
+          git diff --cached --quiet || git commit -m "Update profile cards"
+          git pull --rebase origin main
           git push

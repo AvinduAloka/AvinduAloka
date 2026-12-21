@@ -59,19 +59,19 @@ def fetch(login, token):
                      'totalCommitContributions totalIssueContributions totalPullRequestContributions '
                      'contributionCalendar{totalContributions}}')
     q = ('{user(login:"%s"){createdAt %s repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC,'
-         'orderBy:{field:CREATED_AT,direction:DESC}){nodes{createdAt primaryLanguage{name}}}}}'
+         'orderBy:{field:CREATED_AT,direction:DESC}){nodes{name createdAt primaryLanguage{name}}}}}'
          % (login, " ".join(frags)))
     u = gql(q, token)
     repos = collections.defaultdict(list)
     for n in u["repositories"]["nodes"]:
-        repos[int(n["createdAt"][:4])].append((n["primaryLanguage"] or {}).get("name"))
+        repos[int(n["createdAt"][:4])].append((n["name"], (n["primaryLanguage"] or {}).get("name")))
     out = []
     for y in years:
         c = u[f"y{y}"]
-        langs = [l for l in repos[y] if l]
+        langs = [l for _, l in repos[y] if l]
         out.append(dict(year=y, total=c["contributionCalendar"]["totalContributions"],
                         commits=c["totalCommitContributions"], prs=c["totalPullRequestContributions"],
-                        issues=c["totalIssueContributions"], repos=len(repos[y]),
+                        issues=c["totalIssueContributions"], repos=len(repos[y]), names=[nm for nm, _ in repos[y]],
                         lang=collections.Counter(langs).most_common(1)[0][0] if langs else None,
                         first=(y == int(created[:4]))))
     return out
@@ -118,9 +118,19 @@ def esc(t):
 def rows_for(d):
     if d["total"] is None:
         return ["Waiting for the first automatic update.", "-", "-"]
-    r3 = ("No new repositories created this year." if not d["repos"] else
-          f"Created {d['repos']:,} new {'repository' if d['repos'] == 1 else 'repositories'}."
-          + (f" Most used language: {d['lang']}." if d["lang"] else ""))
+    def short(nm):
+        return nm if len(nm) <= 20 else nm[:18] + ".."
+    names = [short(nm) for nm in d.get("names", [])]
+    lang = f" Mostly {d['lang']}." if d["lang"] else ""
+    if not d["repos"]:
+        r3 = "No new public repositories this year."
+    else:
+        more = lambda k: (f" and {len(names) - k} more" if len(names) > k else "")
+        options = [f"New: {', '.join(names[:2])}{more(2)}.{lang}",
+                   f"New: {', '.join(names[:2])}{more(2)}.",
+                   f"New: {names[0]}{more(1)}.",
+                   f"{d['repos']} new repositories."]
+        r3 = next((o for o in options if len(wrap(o, 12.5, CARD_W - 56)) <= 3), options[-1])
     return [f"{d['total']:,} contributions on GitHub in {d['year']}.",
             f"{d['commits']:,} commits, {d['prs']:,} pull requests and {d['issues']:,} issues opened.", r3]
 

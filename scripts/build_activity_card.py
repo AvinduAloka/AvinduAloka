@@ -27,6 +27,16 @@ THEMES = {
                  pill_tx="#3fb950", tip_bg="#f0f6fc", tip_tx="#0d1117", stat="#161b22"),
 }
 
+# Skill levels shown in the right-hand chart. These are my own ratings, not GitHub data: edit freely.
+# One colour (red), darker for higher levels.
+SKILLS = [
+    ("C#", 80, "#b91c1c"),
+    ("PHP", 60, "#dc2626"),
+    ("React", 60, "#ef4444"),
+    ("JavaScript", 40, "#f87171"),
+    ("Python", 30, "#fca5a5"),
+]
+
 QUERY = """
 query($login:String!){
   user(login:$login){
@@ -160,13 +170,13 @@ def build(total, all_weeks, langs, live, theme):
 
     # ---------- column 2: top languages ----------
     x0, tw = 624, 560
-    header(x0, '<path d="M11 8l-6 8 6 8M21 8l6 8-6 8"/>', "Top Languages", "Across my public repositories")
-    rows = langs if live and langs else [("-", 0, c["bar"])] * 5
+    header(x0, '<path d="M11 8l-6 8 6 8M21 8l6 8-6 8"/>', "Skill Level", "My own rating of how comfortable I am")
+    rows = SKILLS
     for i, (name, pct, color) in enumerate(rows[:5]):
         y = 84 + i * 42
         s.append(f'<text x="{x0}" y="{y}" {FF} font-size="13" font-weight="700" fill="{c["text"]}">{name}</text>')
         s.append(f'<text x="{x0 + tw}" y="{y}" {FF} font-size="13" font-weight="500" fill="{c["sub"]}" '
-                 f'text-anchor="end">{pct:.1f}%</text>' if pct else
+                 f'text-anchor="end">{pct:.0f}%</text>' if pct else
                  f'<text x="{x0 + tw}" y="{y}" {FF} font-size="13" font-weight="500" fill="{c["sub"]}" text-anchor="end">-</text>')
         s.append(f'<rect x="{x0}" y="{y + 9}" width="{tw}" height="8" rx="4" fill="{c["grid"]}"/>')
         if pct:
