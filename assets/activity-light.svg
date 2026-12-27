@@ -5,8 +5,8 @@
 <text x="34" y="16" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#1f2328">Contributions</text>
 <text x="34" y="35" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#59636e">Public activity, updated daily</text>
 <text x="0" y="96" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#1f2328" letter-spacing="-2">46</text>
-<rect x="72" y="64" width="128" height="26" rx="4" fill="#dafbe1"/>
-<text x="84" y="82" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#1a7f37">↑  +15 this week</text>
+<rect x="72" y="64" width="120" height="26" rx="4" fill="#dafbe1"/>
+<text x="84" y="82" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#1a7f37">↑  +0 this week</text>
 <text x="0" y="122" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#59636e">30 in the last twelve weeks</text>
 <line x1="32" y1="256.0" x2="560" y2="256.0" stroke="#eaeef2"/>
 <text x="24" y="260.0" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="500" fill="#3d444d" text-anchor="end">0</text>
@@ -18,21 +18,21 @@
 <text x="24" y="180.5" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="500" fill="#3d444d" text-anchor="end">15</text>
 <line x1="32" y1="150.0" x2="560" y2="150.0" stroke="#eaeef2"/>
 <text x="24" y="154.0" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="500" fill="#3d444d" text-anchor="end">20</text>
-<text x="54.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">Oct 4</text>
-<text x="98.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">11</text>
-<text x="142.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">18</text>
-<rect x="180.0" y="229.5" width="12" height="26.5" rx="2" fill="#d8dee4"/>
-<text x="186.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">25</text>
-<text x="230.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">Nov 1</text>
-<text x="274.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">8</text>
-<text x="318.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">15</text>
-<text x="362.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">22</text>
-<text x="406.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">29</text>
-<text x="450.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">Dec 6</text>
-<rect x="488.0" y="203.0" width="12" height="53.0" rx="2" fill="#d8dee4"/>
-<text x="494.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">13</text>
-<rect x="532.0" y="176.5" width="12" height="79.5" rx="2" fill="#c2410c"/>
-<text x="538.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">20</text>
+<text x="54.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">Oct 11</text>
+<text x="98.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">18</text>
+<rect x="136.0" y="229.5" width="12" height="26.5" rx="2" fill="#d8dee4"/>
+<text x="142.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">25</text>
+<text x="186.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">Nov 1</text>
+<text x="230.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">8</text>
+<text x="274.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">15</text>
+<text x="318.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">22</text>
+<text x="362.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">29</text>
+<text x="406.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">Dec 6</text>
+<rect x="444.0" y="203.0" width="12" height="53.0" rx="2" fill="#d8dee4"/>
+<text x="450.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">13</text>
+<rect x="488.0" y="176.5" width="12" height="79.5" rx="2" fill="#d8dee4"/>
+<text x="494.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">20</text>
+<text x="538.0" y="274" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" fill="#3d444d" text-anchor="middle">27</text>
 <g fill="none" stroke="#1f2328" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(624,2)"><path d="M11 8l-6 8 6 8M21 8l6 8-6 8"/></g>
 <text x="658" y="16" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#1f2328">Skill Level</text>
 <text x="658" y="35" font-family="'Google Sans','Product Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#59636e">My own rating of how comfortable I am</text>
